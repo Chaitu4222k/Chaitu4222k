@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 220" width="560" height="220" role="img" aria-label="Darling local-first macOS voice AI assistant">
+  <rect width="560" height="220" rx="12" fill="#0F1419" stroke="#243041" stroke-width="1.5"/>
+  <text x="24" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.6" fill="#F59E0B">PRIVATE · LOCAL-FIRST MACOS AI</text>
+  <text x="24" y="60" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700" fill="#F8FAFC">Darling (ThoughtForge)</text>
+  <rect x="24" y="92" width="124" height="58" rx="8" fill="#17202A" stroke="#2DD4BF" stroke-opacity="0.6"/>
+  <text x="86" y="117" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#F8FAFC">Voice / VAD</text>
+  <text x="86" y="135" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#94A3B8">whisper.cpp</text>
+  <rect x="172" y="92" width="144" height="58" rx="8" fill="#78350F" fill-opacity="0.28" stroke="#F59E0B"/>
+  <text x="244" y="117" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#FCD34D">Privacy Firewall</text>
+  <text x="244" y="135" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#FDE68A">127.0.0.1 only</text>
+  <rect x="340" y="92" width="196" height="58" rx="8" fill="#17202A" stroke="#2DD4BF" stroke-opacity="0.6"/>
+  <text x="438" y="117" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#F8FAFC">Native macOS Bridge</text>
+  <text x="438" y="135" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#94A3B8">NSWindow · EventKit · AXUI</text>
+  <path d="M 148 121 L 172 121 M 316 121 L 340 121" stroke="#2DD4BF" stroke-width="2"/>
+  <text x="24" y="190" font-family="ui-monospace, monospace" font-size="11" fill="#94A3B8">8.0% → 0.0% idle CPU   ·   0 Chrome wrappers   ·   18/18 tests</text>
+</svg>

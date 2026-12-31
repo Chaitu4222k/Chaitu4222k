@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 220" width="560" height="220" role="img" aria-label="Healthcare AI Clinical Documentation workflow">
+  <rect width="560" height="220" rx="12" fill="#0F1419" stroke="#243041" stroke-width="1.5"/>
+  <text x="24" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.6" fill="#2DD4BF">WORK · SANITIZED ARCHITECTURE</text>
+  <text x="24" y="60" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700" fill="#F8FAFC">Clinical AI Documentation Pipeline</text>
+  <rect x="24" y="92" width="112" height="58" rx="8" fill="#17202A" stroke="#2DD4BF" stroke-opacity="0.6"/>
+  <text x="80" y="117" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#F8FAFC">1. Collect</text>
+  <text x="80" y="135" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#94A3B8">7-layer ctx</text>
+  <path d="M 136 121 L 156 121" stroke="#2DD4BF" stroke-width="2"/><polygon points="154,116 162,121 154,126" fill="#2DD4BF"/>
+  <rect x="162" y="92" width="116" height="58" rx="8" fill="#17202A" stroke="#F59E0B" stroke-opacity="0.7"/>
+  <text x="220" y="117" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#F8FAFC">2. Validate</text>
+  <text x="220" y="135" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#FCD34D">block gaps</text>
+  <path d="M 278 121 L 298 121" stroke="#F59E0B" stroke-width="2"/><polygon points="296,116 304,121 296,126" fill="#F59E0B"/>
+  <rect x="304" y="92" width="116" height="58" rx="8" fill="#17202A" stroke="#2DD4BF" stroke-opacity="0.6"/>
+  <text x="362" y="117" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#F8FAFC">3. Generate</text>
+  <text x="362" y="135" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#94A3B8">diagnosisRole</text>
+  <path d="M 420 121 L 440 121" stroke="#2DD4BF" stroke-width="2"/><polygon points="438,116 446,121 438,126" fill="#2DD4BF"/>
+  <rect x="446" y="92" width="90" height="58" rx="8" fill="#0F766E" fill-opacity="0.25" stroke="#2DD4BF"/>
+  <text x="491" y="117" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#F8FAFC">4. Persist</text>
+  <text x="491" y="135" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#5EEAD4">MongoDB</text>
+  <text x="24" y="190" font-family="ui-monospace, monospace" font-size="11" fill="#94A3B8">primary | secondary | null   ·   eval: 30/30 primary · 12/12 comorbidity</text>
+</svg>

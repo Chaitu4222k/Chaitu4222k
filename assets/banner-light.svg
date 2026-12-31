@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Konduru Chaitanya — Full-Stack and Applied AI Developer">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#E5E0D5" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#14B8A6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="280" rx="16" fill="#F8F6F1" stroke="#E2DCD0" stroke-width="2"/>
+  <rect width="1200" height="280" rx="16" fill="url(#grid)"/>
+  <rect x="0" y="0" width="1200" height="6" rx="3" fill="url(#accent)"/>
+  <circle cx="1050" cy="140" r="88" fill="none" stroke="#0F766E" stroke-opacity="0.16" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <circle cx="1050" cy="140" r="56" fill="none" stroke="#D97706" stroke-opacity="0.24" stroke-width="1.5"/>
+  <circle cx="1050" cy="140" r="10" fill="#0F766E"/>
+  <circle cx="1098" cy="108" r="6" fill="#D97706"/>
+  <circle cx="1002" cy="176" r="5" fill="#0F766E" fill-opacity="0.7"/>
+  <line x1="1050" y1="140" x2="1098" y2="108" stroke="#14181F" stroke-opacity="0.2" stroke-width="1.5"/>
+  <line x1="1050" y1="140" x2="1002" y2="176" stroke="#14181F" stroke-opacity="0.2" stroke-width="1.5"/>
+  <text x="68" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="600" letter-spacing="2.4" fill="#0F766E">BENGALURU, INDIA  ·  FULL-STACK &amp; APPLIED AI</text>
+  <text x="68" y="154" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="54" font-weight="700" letter-spacing="-1.5" fill="#14181F">Konduru Chaitanya</text>
+  <text x="68" y="202" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="21" font-weight="400" fill="#475569">Building full-stack web apps &amp; reliable LLM workflows that hold up past the prompt.</text>
+  <rect x="68" y="226" width="128" height="26" rx="13" fill="#0F766E" fill-opacity="0.1"/>
+  <text x="132" y="244" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#0F766E">2+ yrs MERN + AI</text>
+  <rect x="208" y="226" width="120" height="26" rx="13" fill="#D97706" fill-opacity="0.12"/>
+  <text x="268" y="244" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#B45309">IIIT Trichy '24</text>
+</svg>

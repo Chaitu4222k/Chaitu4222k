@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 220" width="560" height="220" role="img" aria-label="Indian Mainboard IPO Risk and Exit Calculator">
+  <rect width="560" height="220" rx="12" fill="#0F1419" stroke="#243041" stroke-width="1.5"/>
+  <text x="24" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.6" fill="#2DD4BF">ZERO-DEPENDENCY · LIVE ON PORTFOLIO</text>
+  <text x="24" y="60" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700" fill="#F8FAFC">IPO Risk &amp; Exit Calculator</text>
+  <polyline points="32,148 96,136 160,118 224,126 288,96 352,102 416,82 480,90 528,74" fill="none" stroke="#2DD4BF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="32" y1="112" x2="528" y2="112" stroke="#F59E0B" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <circle cx="288" cy="96" r="5" fill="#F59E0B"/>
+  <text x="415" y="106" font-family="ui-monospace, monospace" font-size="10" fill="#FCD34D">Trailing SL (4% / 6%)</text>
+  <text x="24" y="190" font-family="ui-monospace, monospace" font-size="11" fill="#94A3B8">20.8% STCG solver · 100-pt evaluator · 9/9 edge-case checks</text>
+</svg>

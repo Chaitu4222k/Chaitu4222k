@@ -13,7 +13,7 @@ I'm a Full-Stack Developer (Acting Frontend Team Lead) at **The Valor Solution**
 <tr>
 <td width="50%" valign="top">
 <img src="assets/card-healthcare.svg" width="100%" alt="Multi-Prompt AI Documentation Platform">
-<p><b>AI-Assisted Documentation Platform (Day Job)</b> — End-to-end ownership across frontend, backend, DB, prompts, and templates. Built multi-prompt orchestration (global rules, extraction, historical review, final generation), message-level MongoDB chat recovery, living care plans, and outbound save APIs for downstream client sync.</p>
+<p><b>AI-Assisted Documentation Platform (Day Job)</b> — End-to-end ownership across <b>10 main UI pages</b>, <b>81 APIs</b>, and <b>54 subcategory templates</b> (~<b>10K+ notes/year</b>). Built multi-prompt orchestration, AI prompt caching (up to <b>~94K</b> reused input tokens/call), MongoDB chat recovery, living care plans, and outbound sync APIs.</p>
 <p><code>React</code> <code>Node.js</code> <code>TypeORM</code> <code>MongoDB</code> <code>OpenAI</code><br><i>Employer code is private · sanitized overview on portfolio</i></p>
 </td>
 <td width="50%" valign="top">
